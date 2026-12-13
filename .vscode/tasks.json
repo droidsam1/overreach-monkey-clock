@@ -1,0 +1,54 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Connect IQ: setup",
+      "type": "process",
+      "command": "python3",
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "scripts/ciq.py",
+          "setup"
+        ]
+      },
+      "args": [
+        "scripts/ciq.py",
+        "setup"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "runOptions": {
+        "runOn": "folderOpen"
+      }
+    },
+    {
+      "label": "Connect IQ: build",
+      "type": "process",
+      "command": "python3",
+      "windows": {
+        "command": "py",
+        "args": [
+          "-3",
+          "scripts/ciq.py",
+          "build"
+        ]
+      },
+      "args": [
+        "scripts/ciq.py",
+        "build"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
