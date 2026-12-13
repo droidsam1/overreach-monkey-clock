@@ -1,0 +1,7 @@
+*.prg
+*.iq
+*.der
+*.pem
+*.jungle.debug
+bin/
+build/
