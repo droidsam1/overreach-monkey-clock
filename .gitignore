@@ -5,3 +5,7 @@
 *.jungle.debug
 bin/
 build/
+
+__pycache__/
+developer_key
+developer_key.*

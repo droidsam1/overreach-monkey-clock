@@ -11,3 +11,11 @@ Keep watch behavior offline during the wake window. Keep personal sensor data an
 ## Integration
 
 Revisit the optional iOS transport after the standalone architecture decision. Keep iOS implementation in Overreach and version any exchange format shared by the two repositories.
+
+## Workspace
+
+Use [development setup](docs/development.md) to install and check the pinned SDK, then build the FR265 probe.
+Read [coding standards](CODING_STANDARDS.md) before editing Monkey C.
+
+- Use [connect-iq-build](.agents/skills/connect-iq-build/SKILL.md) for SDK setup or compiler diagnostics.
+- Use [watch-probe](.agents/skills/watch-probe/SKILL.md) for experiments on Garmin hardware.

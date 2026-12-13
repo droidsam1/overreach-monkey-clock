@@ -1,0 +1,10 @@
+version = 1
+name = "Garmin Connect IQ (Windows)"
+
+[setup]
+script = "py -3 scripts/ciq.py setup"
+
+[[actions]]
+name = "Build Forerunner 265 probe"
+icon = "run"
+command = "py -3 scripts/ciq.py build"
