@@ -1,6 +1,6 @@
 # Garmin Wake S11 — sleep and circadian evidence
 
-Issue: [#608](https://github.com/droidsam1/overreach/issues/608) · Epic: [#597](https://github.com/droidsam1/overreach/issues/597)
+Issue: [#12](https://github.com/droidsam1/overreach-monkey-clock/issues/12) · Epic: [#1](https://github.com/droidsam1/overreach-monkey-clock/issues/1)
 
 Reviewed 2026-12-13. This is a literature review, not a Forerunner 265 or Garmin alarm validation. It does not establish a safe or effective wake time for an individual.
 

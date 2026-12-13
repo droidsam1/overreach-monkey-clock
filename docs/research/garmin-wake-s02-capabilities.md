@@ -5,7 +5,7 @@
 **SDK reference:** Connect IQ SDK 9.3.1, released 2026-12-08 (Garmin SDK page).  
 **Device target:** Forerunner 265, Connect IQ API 5.2, 416 × 416 round AMOLED.
 
-This is a capability map, not evidence that an overnight wake alarm works reliably. Per [#597](https://github.com/droidsam1/overreach/issues/597), simulator or API documentation cannot substitute for measurements on a real Forerunner 265. No native alarm settings are changed. Keep an independently configured native alarm during all future experiments.
+This is a capability map, not evidence that an overnight wake alarm works reliably. Per [#1](https://github.com/droidsam1/overreach-monkey-clock/issues/1), simulator or API documentation cannot substitute for measurements on a real Forerunner 265. No native alarm settings are changed. Keep an independently configured native alarm during all future experiments.
 
 ## Device and API matrix
 
